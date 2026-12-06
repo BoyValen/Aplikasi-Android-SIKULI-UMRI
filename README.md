@@ -3,9 +3,6 @@
 Aplikasi Android untuk membantu mahasiswa UMRI melihat informasi akademik dari portal SIKULI UMRI: `https://sikuli.umri.ac.id`.
 
 Aplikasi mengambil data dari halaman web SIKULI, bukan dari API publik. Perubahan pada portal dapat memengaruhi login, pembacaan data, atau pengumpulan tugas.
-## Download & Instalasi (Android)
-
-Unduh APK versi terbaru dari bagian **Releases** pada repository ini jika sudah tersedia.
 
 **Cara memasang:**
 ## Download & Instalasi (Android)
