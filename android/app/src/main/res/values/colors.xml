@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary Colors -->
+    <color name="primary">#1E50D8</color>
+    <color name="primary_dark">#1740B0</color>
+    <color name="primary_container">#EFF6FF</color>
+    <color name="on_primary_container">#1E40AF</color>
+
+    <!-- Brand Secondary / Accent Colors -->
+    <color name="secondary">#059669</color>
+    <color name="secondary_container">#DCFCE7</color>
+    <color name="on_secondary_container">#166534</color>
+
+    <!-- Neutral & Background Colors -->
+    <color name="app_background">#F8FAFC</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="stroke_border">#E2E8F0</color>
+
+    <!-- Text Colors (High Contrast) -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_tertiary">#64748B</color>
+
+    <!-- Status & Warning Colors -->
+    <color name="status_open_bg">#DCFCE7</color>
+    <color name="status_open_text">#166534</color>
+    <color name="status_closed_bg">#F1F5F9</color>
+    <color name="status_closed_text">#64748B</color>
+    <color name="status_due_bg">#FEE2E2</color>
+    <color name="status_due_text">#991B1B</color>
+</resources>

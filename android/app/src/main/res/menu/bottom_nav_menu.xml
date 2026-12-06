@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_schedule"
+        android:icon="@drawable/ic_schedule"
+        android:title="Jadwal" />
+    <item
+        android:id="@+id/navigation_attendance"
+        android:icon="@drawable/ic_attendance"
+        android:title="Absen" />
+    <item
+        android:id="@+id/navigation_tasks"
+        android:icon="@drawable/ic_task"
+        android:title="Tugas" />
+    <item
+        android:id="@+id/navigation_materials"
+        android:icon="@drawable/ic_material"
+        android:title="Materi" />
+    <item
+        android:id="@+id/navigation_grades"
+        android:icon="@drawable/ic_grade"
+        android:title="Nilai" />
+</menu>

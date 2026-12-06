@@ -1,0 +1,21 @@
+# Android and Gradle generated files
+android/.gradle/
+android/**/build/
+android/local.properties
+android/.jdk*/
+
+# IDE metadata
+.idea/
+android/.idea/
+
+# Android signing keys
+*.jks
+*.keystore
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Keep private Markdown documentation out of Git; publish only the root README
+*.md
+!/README.md
