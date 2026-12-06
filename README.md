@@ -8,9 +8,14 @@ Aplikasi mengambil data dari halaman web SIKULI, bukan dari API publik. Perubaha
 Unduh APK versi terbaru dari bagian **Releases** pada repository ini jika sudah tersedia.
 
 **Cara memasang:**
-1. Buka bagian **Releases** pada repository ini dan unduh file `app-release.apk`.
+## Download & Instalasi (Android)
+
+👉 **[Download SIKULI UMRI Mobile v1.0 (APK)](https://github.com/BoyValen/Aplikasi-Android-SIKULI-UMRI/raw/main/android/app/release/app-release.apk)**
+
+*Cara memasang:*
+1. Klik link **Download** di atas untuk langsung mengunduh file `app-release.apk`.
 2. Buka file yang sudah terunduh di HP Android Anda.
-3. Jika muncul peringatan keamanan, aktifkan izin **Izinkan dari sumber ini** (*Install unknown apps*), lalu tekan **Instal**.
+3. Jika muncul peringatan keamanan, aktifkan izin *Izinkan dari sumber ini* (*Install unknown apps*), lalu tekan *Instal*.
 
 ## Spek minimum untuk memasang dan membuka aplikasi
 
